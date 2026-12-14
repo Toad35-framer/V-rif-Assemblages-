@@ -2,7 +2,7 @@
 
 Outil en ligne pour vérifier les assemblages de charpente bois et les renforts de poutres, avec une vue 3D, un essai de chargement et une note de calcul exportable.
 
-**Utiliser l’outil :** https://toad35-framer.github.io/outils-bois/verif-assemblages/
+**Utiliser l’outil :** [https://toad35-framer.github.io/outils-bois/verif-assemblages/](https://toad35-framer.github.io/V-rif-Assemblages-/)
 
 ## Ce que fait l’outil
 
